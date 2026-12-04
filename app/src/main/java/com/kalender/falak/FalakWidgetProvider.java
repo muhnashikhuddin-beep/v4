@@ -398,7 +398,7 @@ public class FalakWidgetProvider extends AppWidgetProvider {
     private static PendingIntent makeOpenTabIntent(Context context, String tabId, int reqCode) {
         Intent i = new Intent(context, MainActivity.class);
         i.putExtra(EXTRA_OPEN_TAB, tabId);
-        i.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_SINGLE_TOP);
+        i.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
         return PendingIntent.getActivity(
                 context, reqCode, i,
                 PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
