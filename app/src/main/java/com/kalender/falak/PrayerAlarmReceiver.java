@@ -82,7 +82,7 @@ public class PrayerAlarmReceiver extends BroadcastReceiver {
             Intent openIntent = new Intent(context, MainActivity.class);
             openIntent.putExtra(FalakWidgetProvider.EXTRA_OPEN_TAB, "sholat");
             openIntent.putExtra("stop_prayer_sound", true);
-            openIntent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_SINGLE_TOP);
+            openIntent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
             PendingIntent openPi = PendingIntent.getActivity(
                     context, 4202, openIntent,
                     PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
